@@ -129,6 +129,9 @@ jobs:
       - name: Smoke test
         run: bash scripts/smoke.sh http://localhost:8080
 
+      - name: Ver el arranque del contenedor
+        run: docker logs api
+
   produccion:
     name: Desplegar en producción
     needs: [empaquetar, staging]
